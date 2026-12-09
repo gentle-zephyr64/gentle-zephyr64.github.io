@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51xtv我要播影院_在线高清影视观看平台_家庭影音娱乐聚合</title>
+<meta name="description" content="51xtv我要播影院是面向家庭用户的在线影音聚合平台，提供高清影视片库、专题片单、播放指南与设备适配技巧，让每一次观影都轻松流畅。">
+<meta name="keywords" content="51xtv我要播影院,在线观影,高清影视,家庭影音,片单推荐">
+<meta name="author" content="51xtv我要播影院">
+<meta property="og:title" content="51xtv我要播影院_在线高清影视观看平台_家庭影音娱乐聚合">
+<meta property="og:description" content="51xtv我要播影院聚合高清影视片库与主题片单，提供播放指南、设备适配与观影技巧，打造舒适的家庭影音体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-dark:#2b43a8;
+  --brand-soft:#e7ecff;
+  --accent:#f2643d;
+  --ink:#1d2433;
+  --ink-2:#4a5468;
+  --line:#dbe2f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(35,55,120,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.62em 1.25em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;
+  transition:background .22s,transform .18s,box-shadow .22s;font-size:.95rem;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(59,91,219,.28)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #9db0ff;outline-offset:2px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;padding:.55rem 1.15rem;max-width:var(--maxw);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#6b8bff);display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;flex:none}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.45rem .72rem;border-radius:8px;font-size:.94rem;color:var(--ink-2);font-weight:500}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink)}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:transform .25s,opacity .25s}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef2ff;
+  background:linear-gradient(135deg,#243a8f 0%,#3b5bdb 52%,#5f7cf0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 55%;width:70vw;height:70vw;max-width:720px;max-height:720px;
+  background:radial-gradient(circle,rgba(255,255,255,.20),transparent 62%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 1.15rem 3.8rem;max-width:var(--maxw);margin:0 auto}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p{color:#d7e0ff;font-size:1.03rem;max-width:34em}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:.28em 1em;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-actions .btn{background:#fff;color:var(--brand-dark)}
+.hero-actions .btn:hover{background:#eaf0ff}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 46px rgba(10,22,70,.38);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#c8d4ff}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 1.15rem 2.8rem;gap:1.8rem}
+  .hero-figure{order:-1}
+  .hero-stats{gap:1.1rem}
+}
+/* sections */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:760px;margin:0 auto 2.1rem;text-align:center}
+.section-head p{font-size:.98rem}
+.divider{width:56px;height:4px;border-radius:2px;background:var(--brand);margin:.9rem auto 0}
+/* card grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-4,.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(35,55,120,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9c6f5}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;margin-bottom:.9rem}
+.tag{display:inline-block;font-size:.74rem;padding:.16em .7em;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);font-weight:600;margin-right:.35em;letter-spacing:.3px}
+.meta{font-size:.8rem;color:#7b8499;margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42em 1.05em;font-size:.88rem;cursor:pointer;transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(59,91,219,.28)}
+.search-row{display:flex;gap:.6rem;max-width:520px;margin:0 auto 1.6rem}
+.search-row input{
+  flex:1;padding:.7em 1em;border:1px solid var(--line);border-radius:999px;font-size:.95rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,91,219,.16)}
+.empty-note{text-align:center;color:#7b8499;font-size:.92rem;padding:1rem 0 0;display:none}
+.empty-note.show{display:block}
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.feature-list li{display:flex;gap:.85rem;align-items:flex-start}
+.feature-ico{
+  flex:none;width:38px;height:38px;border-radius:11px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.feature-list strong{display:block;color:var(--ink);font-size:.98rem}
+.feature-list span{font-size:.9rem;color:var(--ink-2)}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:1.6rem}}
+.split-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;list-style:none;padding:0;margin:0}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;position:relative;transition:transform .25s,box-shadow .25s}
+.steps li:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.92rem;margin-bottom:.75rem;
+}
+.steps h3{font-size:1rem;margin-bottom:.35rem}
+.steps p{font-size:.88rem;margin:0}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+/* article list */
+.news-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;flex-wrap:wrap;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#b9c6f5;box-shadow:0 6px 16px rgba(35,55,120,.09)}
+.news-item h3{font-size:.98rem;margin:0 0 .2rem}
+.news-item p{font-size:.86rem;margin:0}
+.news-item time{font-size:.78rem;color:#7b8499;white-space:nowrap}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f4f7ff}
+.faq-q .ind{transition:transform .25s;color:var(--brand);font-weight:800;flex:none}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;margin:0}
+/* subscribe */
+.subscribe{background:linear-gradient(135deg,#2b43a8,#3b5bdb);border-radius:var(--radius);color:#fff;padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow)}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d7e0ff;max-width:36em;margin:0 auto 1.4rem}
+.sub-form{display:flex;gap:.6rem;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.sub-form input{flex:1;min-width:200px;padding:.72em 1em;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.95rem}
+.sub-form input::placeholder{color:#c8d4ff}
+.sub-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+/* host banner */
+.host{display:grid;grid-template-columns:2fr 1fr;gap:1.2rem;align-items:stretch}
+@media (max-width:860px){.host{grid-template-columns:1fr}}
+.host-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.host-card.alt{background:var(--brand-soft);border-color:#c7d3fb}
+/* footer */
+footer{background:#182040;color:#c3cceb;padding:2.6rem 0 1.6rem;font-size:.9rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem}
+.foot-grid a{color:#b7c2e6}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a0c9;font-size:.82rem}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,22px);
+  background:#1d2433;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 10px 24px rgba(59,91,219,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* engagement */
+.engage{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.engage button{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.36em .92em;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;display:inline-flex;align-items:center;gap:.35em;transition:all .2s;
+}
+.engage button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.engage button.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.engage button.liked{background:#fff0ea;border-color:var(--accent);color:#cf4a26}
+/* author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,52,.55);display:none;place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem 1.5rem;box-shadow:0 24px 60px rgba(10,20,50,.35);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.4rem}
+.modal p{font-size:.9rem}
+.modal-close{margin-top:1rem}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--brand-soft)}
+.author-row{display:flex;gap:.9rem;align-items:center;margin-bottom:.9rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="主导航">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51xtv我要播影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">平台概览</a></li>
+      <li><a href="#library">片库精选</a></li>
+      <li><a href="#guide">播放指南</a></li>
+      <li><a href="#device">设备适配</a></li>
+      <li><a href="#news">影音资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding:0">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">家庭影音 · 高清视界</span>
+        <h1 id="heroTitle">51xtv我要播影院，让好片随时开场</h1>
+        <p>51xtv我要播影院围绕家庭观影场景，整合高清影视片库、主题片单与播放技巧，用更清晰的分类和更顺手的操作，把客厅变成一间随身携带的私人影院。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览片库精选</a>
+          <a class="btn ghost" href="#guide">查看播放指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1200+</strong><span>精选影片条目</span></li>
+          <li><strong>48</strong><span>主题片单专题</span></li>
+          <li><strong>6</strong><span>常见设备适配</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="51xtv我要播影院家庭客厅大屏观影场景" loading="eager" width="1000" height="625">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="introTitle">关于 51xtv我要播影院</h2>
+        <p>我们相信，观影体验不止取决于片源，更取决于入口是否清晰、操作是否顺手、内容是否经得起挑选。51xtv我要播影院从这三点出发，为家庭用户梳理一条更省心的观影路径。</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院高清影视片库分类界面示意" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>片库分类更直观</h3>
+            <p>按类型、年份、热度与时长组织片库，减少翻找时间。51xtv我要播影院让每一次打开都能在三步之内找到想看的影片。</p>
+            <div class="meta"><span class="tag">片库</span><span>分类检索</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院主题片单与专题策划展示" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>主题片单有脉络</h3>
+            <p>按情绪、导演、系列与季节组织专题片单，让选择不再随机。51xtv我要播影院的编辑团队会持续补充新的观影线索。</p>
+            <div class="meta"><span class="tag">片单</span><span>专题策划</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院多设备切换与播放设置示意" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>播放设置更省心</h3>
+            <p>手机、平板、电视与投影之间切换时，清晰度与字幕偏好可以沿用。51xtv我要播影院把设置做成一次调整、长期受益。</p>
+            <div class="meta"><span class="tag">播放</span><span>设备适配</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="libraryTitle">片库精选与标签筛选</h2>
+        <p>从近期热议到经典重看，51xtv我要播影院为不同心情准备了不同入口。选择一个标签，快速缩小范围，再决定今晚的观影计划。</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索片库</label>
+        <input id="searchInput" type="search" placeholder="搜索片名或主题，例如：悬疑、家庭、纪录" autocomplete="off">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filters" id="filterChips" role="group" aria-label="片库标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="剧情" type="button">剧情</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="家庭" type="button">家庭</button>
+        <button class="chip" data-filter="纪录" type="button">纪录</button>
+        <button class="chip" data-filter="动画" type="button">动画</button>
+      </div>
+
+      <div class="grid grid-3" id="libraryGrid">
+        <article class="card" data-tags="悬疑 剧情">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院悬疑剧情片《雾港来信》画面" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封被海水打湿的信件，牵出港口小城二十年的旧案。节奏克制，线索细密，适合喜欢慢慢拼图的观众。</p>
+            <div class="meta"><span><span class="tag">悬疑</span><span class="tag">剧情</span></span><span>118 分钟</span></div>
+            <div class="engage">
+              <button class="like-btn" type="button" data-count="126">♡ 想看 <b>126</b></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="家庭 剧情">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院家庭剧情片《周末厨房》场景" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>周末厨房</h3>
+            <p>三代人围着一张餐桌，把没说出口的话做成一道道家常菜。温和、耐看，适合全家一起观看。</p>
+            <div class="meta"><span><span class="tag">家庭</span><span class="tag">剧情</span></span><span>104 分钟</span></div>
+            <div class="engage">
+              <button class="like-btn" type="button" data-count="203">♡ 想看 <b>203</b></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="纪录 家庭">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院纪录作品《山海之间》自然影像" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>跟随四位摄影师记录候鸟迁徙与海岸四季，画面细腻，配乐舒展，是家庭大屏里很耐看的一部纪录作品。</p>
+            <div class="meta"><span><span class="tag">纪录</span><span class="tag">家庭</span></span><span>92 分钟</span></div>
+            <div class="engage">
+              <button class="like-btn" type="button" data-count="88">♡ 想看 <b>88</b></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="动画 家庭">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院动画长片《云端邮差》画面" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>云端邮差</h3>
+            <p>一部关于送信与告别的动画长片，色彩明亮、情感真挚。51xtv我要播影院建议作为亲子观影的周末首选。</p>
+            <div class="meta"><span><span class="tag">动画</span><span class="tag">家庭</span></span><span>86 分钟</span></div>
+            <div class="engage">
+              <button class="like-btn" type="button" data-count="241">♡ 想看 <b>241</b></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="悬疑 剧情">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院悬疑片《第七班列车》夜景画面" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>第七班列车</h3>
+            <p>夜班列车上的七位乘客，各自带着不同的目的地与秘密。结构精巧，适合喜欢推理与人物的观众。</p>
+            <div class="meta"><span><span class="tag">悬疑</span><span class="tag">剧情</span></span><span>127 分钟</span></div>
+            <div class="engage">
+              <button class="like-btn" type="button" data-count="157">♡ 想看 <b>157</b></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="纪录 剧情">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="51xtv我要播影院纪录剧情作品《城市慢跑者》街头画面" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>城市慢跑者</h3>
+            <p>以一条城市跑道串起十二个人物故事，把日常与坚持拍得很有温度。适合在晚间安静看完。</p>
+            <div class="meta"><span><span class="tag">纪录</span><span class="tag">剧情</span></span><span>78 分钟</span></div>
+            <div class="engage">
+              <button class="like-btn" type="button" data-count="96">♡ 想看 <b>96</b></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的影片，换个关键词或标签再试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure class="split-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=70" alt="51xtv我要播影院播放设置与高清画质调节示意" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h2 id="guideTitle">四步完成一次顺畅播放</h2>
+          <p>51xtv我要播影院把播放流程做减法：先选片，再确认清晰度，接着调整字幕与音轨，最后进入大屏。照着下面的顺序操作，第一次使用也能很快上手。</p>
+          <ul class="feature-list">
+            <li>
+              <span class="feature-ico" aria-hidden="true">1</span>
+              <span><strong>选片：先定心情再定类型</strong>从主题片单进入往往比逐条翻找更快，51xtv我要播影院会保留你最近浏览的入口。</span>
+            </li>
+            <li>
+              <span class="feature-ico" aria-hidden="true">2</span>
+              <span><strong>画质：按带宽选择清晰度</strong>网络稳定时优先高清，移动场景可切到标清，减少等待与卡顿。</span>
+            </li>
+            <li>
+              <span class="feature-ico" aria-hidden="true">3</span>
+              <span><strong>字幕：字号与语言一次设定</strong>字幕偏好可以沿用至下一部影片，长辈观看时建议适当放大字号。</span>
+            </li>
+            <li>
+              <span class="feature-ico" aria-hidden="true">4</span>
+              <span><strong>投屏：确认同一网络再连接</strong>手机与电视处于同一局域网时，投屏成功率更高，画面也更稳定。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Device -->
+  <section id="device" aria-labelledby="deviceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="deviceTitle">不同设备的观影建议</h2>
+        <p>同一部影片，在不同屏幕上会有不同的观看感受。51xtv我要播影院整理了常见设备的适配建议，帮助你把画质、声音和舒适度调到更合适的位置。</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>手机随身观看</h3>
+          <p>适合通勤与碎片时间，建议开启护眼模式并保持合适音量。</p>
+        </li>
+        <li>
+          <h3>平板客厅辅助</h3>
+          <p>横屏观看更接近影院比例，字幕字号可适当下调一档。</p>
+        </li>
+        <li>
+          <h3>电视大屏主场</h3>
+          <p>建议提前校准画面模式，关闭过度锐化，保留更多细节层次。</p>
+        </li>
+        <li>
+          <h3>投影沉浸体验</h3>
+          <p>控制环境光并预留散热空间，投影距离决定画面尺寸与清晰度。</p>
+        </li>
+      </ol>
+      <div class="host" style="margin-top:2rem">
+        <div class="host-card">
+          <h3 style="margin-top:0">音画同步的小技巧</h3>
+          <p>如果发现对白与口型略有偏差，可先在播放设置里微调音频延迟，通常以 100 毫秒为一档尝试。对于外接音响的家庭，建议先把电视音量与音响音量分开设置，再统一调节，避免来回切换时音量跳变。51xtv我要播影院也在持续更新这类细节说明，让设备之间的差异不再成为观影的障碍。</p>
+        </div>
+        <div class="host-card alt">
+          <h3 style="margin-top:0">片单分享</h3>
+          <p>把这一页推荐给同样爱看电影的朋友，点击下方按钮即可复制当前页面链接。</p>
+          <button class="btn" id="copyLinkBtn" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">影音资讯与片单观察</h2>
+        <p>从片单更新到观看习惯，51xtv我要播影院记录那些与家庭观影有关的细节变化。</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <div>
+            <h3>家庭观影时段正在变得更有规律</h3>
+            <p>周末晚间依旧是主要观看时段，但工作日的短时段观看比例上升，十分钟到半小时的轻松内容更受欢迎。</p>
+          </div>
+          <time datetime="2026-11-26">2026-11-26</time>
+        </li>
+        <li class="news-item">
+          <div>
+            <h3>主题片单的价值在于减少选择成本</h3>
+            <p>面对大量片源时，有明确主题的片单更容易促成观看决策，尤其适合亲子与朋友共同观看的场景。</p>
+          </div>
+          <time datetime="2026-11-18">2026-11-18</time>
+        </li>
+        <li class="news-item">
+          <div>
+            <h3>字幕设置成为中老年用户关注重点</h3>
+            <p>字号、背景透明度与语言切换是使用反馈中提及较多的选项，51xtv我要播影院建议默认提供更大的字号选择。</p>
+          </div>
+          <time datetime="2026-11-09">2026-11-09</time>
+        </li>
+        <li class="news-item">
+          <div>
+            <h3>投屏稳定性与网络环境关系密切</h3>
+            <p>同一网络下的设备连接成功率明显更高，路由器频段与设备距离也会影响播放的连续性与画面清晰度。</p>
+          </div>
+          <time datetime="2026-10-29">2026-10-29</time>
+        </li>
+        <li class="news-item">
+          <div>
+            <h3>纪录类内容在家庭场景中持续增长</h3>
+            <p>自然、人文与城市纪录在家庭共看中表现稳定，画面节奏平和，适合在周末午后或睡前观看。</p>
+          </div>
+          <time datetime="2026-10-15">2026-10-15</time>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap" style="max-width:860px">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于 51xtv我要播影院的使用疑问，这里整理了出现频率较高的几个回答。</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">51xtv我要播影院的片库多久更新一次？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>片库与主题片单会持续补充，通常按周整理新增条目，节假日前后会集中更新一批适合家庭共看的内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看时画面卡顿应该先检查什么？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议先确认网络是否稳定，再尝试调低清晰度；使用投屏时，确保手机与电视处于同一网络，并减少同时占用带宽的设备。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">字幕字号可以固定保存吗？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。在播放设置里调整字号、颜色与背景透明度后，下一次播放会沿用最近的偏好，不必每部影片重新设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的影片在哪里查看？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在片库卡片上点击收藏后，状态会即时变化；收藏内容通常会汇总在个人观影入口中，便于统一管理和回看。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅每周片单提醒</h2>
+        <p>填写邮箱，每周收到一次 51xtv我要播影院的片单更新与观影小贴士，内容精简，不做频繁打扰。</p>
+        <form class="sub-form" id="subForm">
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" required>
+          <button class="btn" type="submit" style="background:#fff;color:#2b43a8">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author / about -->
+  <section aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div>
+          <h2 id="aboutTitle">内容团队与选片标准</h2>
+          <p>51xtv我要播影院的内容团队由编辑、影评撰写者与影音设备爱好者组成。我们在选片时更关注叙事是否完整、画面是否经得起大屏观看，以及是否适合家庭共同观看。每一份片单都会说明推荐理由与适合的观看场景，减少因为信息不足而反复切换的情况。</p>
+          <p>我们也重视观看体验的细节，例如字幕可读性、音轨清晰度与片长安排。对于家庭用户，片单会特别标注节奏与情绪倾向，方便在合适的时间选择合适的影片。</p>
+          <button class="btn ghost" id="authorBtn" type="button">查看编辑团队信息</button>
+        </div>
+        <div class="host-card">
+          <h3 style="margin-top:0">我们的选片原则</h3>
+          <ul class="feature-list">
+            <li><span class="feature-ico" aria-hidden="true">A</span><span><strong>叙事优先</strong>故事完整、人物可信，比单一噱头更耐看。</span></li>
+            <li><span class="feature-ico" aria-hidden="true">B</span><span><strong>大屏友好</strong>画面细节与调色适合电视与投影观看。</span></li>
+            <li><span class="feature-ico" aria-hidden="true">C</span><span><strong>家庭适配</strong>标注节奏与情绪，方便安排共看时段。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>51xtv我要播影院</h4>
+        <p style="color:#b7c2e6;font-size:.86rem">面向家庭用户的在线影音聚合平台，专注片库整理、主题片单与播放体验优化，让每一次打开都更接近想看的影片。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#device">设备适配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容服务</h4>
+        <ul>
+          <li><a href="#news">影音资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">主题片单</a></li>
+          <li><a href="#aboutTitle">选片标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <ul>
+          <li><a href="#subTitle">订阅片单提醒</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li>内容更新：每周整理</li>
+          <li>适配设备：手机 / 平板 / 电视 / 投影</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51xtv我要播影院 · 家庭影音内容聚合</span>
+      <span>页面内容用于观影参考与体验说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <div class="author-row">
+      <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="51xtv我要播影院编辑团队成员头像" loading="lazy" width="120" height="120">
+      <div>
+        <h3 id="authorModalTitle" style="margin:0">编辑团队</h3>
+        <p style="margin:0;font-size:.85rem;color:#7b8499">片单策划 · 影音体验</p>
+      </div>
+    </div>
+    <p>团队成员长期关注家庭影音场景，负责片单整理、播放说明撰写与设备适配建议。我们尽量把复杂的设置说清楚，把选择的成本降下来，让观众把注意力留给影片本身。</p>
+    <p style="font-size:.84rem;color:#7b8499">如需反馈片单建议或播放问题，可通过订阅页留下的邮箱与我们联系。</p>
+    <button class="btn modal-close" id="closeModal" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* library filter + search */
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var cards=document.querySelectorAll('#libraryGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var key=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var titleEl=card.querySelector('h3');
+      var text=(tags+' '+(titleEl?titleEl.textContent:'')+' '+(card.querySelector('p')?card.querySelector('p').textContent:'')).toLowerCase();
+      var matchTag=currentFilter==='all'||tags.indexOf(currentFilter)>-1;
+      var matchKey=!key||text.indexOf(key)>-1;
+      var show=matchTag&&matchKey;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* like + favorite */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        n=n+1;
+        btn.innerHTML='♥ 已想看 <b>'+n+'</b>';
+        showToast('已加入想看清单');
+      }else{
+        n=Math.max(0,n-1);
+        btn.innerHTML='♡ 想看 <b>'+n+'</b>';
+        showToast('已取消想看');
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该影片':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('页面链接已复制');}
+    function fail(){showToast('复制失败，请手动复制地址栏链接');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){fail();}
+    }
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* subscribe form */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail');
+    if(!email.value.trim()){
+      showToast('请先填写邮箱地址');
+      return;
+    }
+    showToast('订阅成功，片单提醒将发送至该邮箱');
+    email.value='';
+  });
+
+  /* author modal */
+  var modal=document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51xtv我要播影院",
+  "alternateName":"51xtv我要播影院_在线高清影视观看平台",
+  "url":"https://www.51xtv.example.com/",
+  "description":"51xtv我要播影院是面向家庭用户的在线影音聚合平台，提供高清影视片库、主题片单、播放指南与设备适配技巧。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51xtv我要播影院",
+    "description":"家庭影音内容聚合与观影体验服务"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51xtv.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
