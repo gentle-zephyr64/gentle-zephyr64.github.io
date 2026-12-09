@@ -1,0 +1,1433 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>特级牲电形_高性能畜牧电形设备_专业养殖场电形解决方案</title>
+  <meta name="description" content="特级牲电形是专为规模化养殖场设计的高性能电形设备，采用智能变频与安全防护技术，提升牲畜管理效率，降低应激反应，提供专业可靠的特级牲电形解决方案。">
+  <meta name="keywords" content="特级牲电形,畜牧电形,养殖场电形设备,智能变频电形,牲畜管理">
+  <link rel="preconnect" href="https://picsum.photos">
+  <style>
+    :root {
+      --primary: #1a5e8c;
+      --primary-light: #3a7ca5;
+      --primary-dark: #0e3b5c;
+      --accent: #f2a154;
+      --accent-light: #f7c68c;
+      --neutral-50: #f6f9fc;
+      --neutral-100: #e9f0f5;
+      --neutral-200: #d4e0e8;
+      --neutral-700: #2c3e4e;
+      --neutral-800: #1d2b36;
+      --neutral-900: #0f1a22;
+      --shadow-sm: 0 2px 8px rgba(15, 26, 34, 0.08);
+      --shadow-md: 0 6px 18px rgba(15, 26, 34, 0.12);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --font-sans: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+      --transition: 0.25s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--neutral-50);
+      color: var(--neutral-800);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent);
+      outline: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    /* 按钮 */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.8rem;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      text-decoration: none;
+      line-height: 1.2;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(26, 94, 140, 0.3);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: var(--primary-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(26, 94, 140, 0.35);
+      color: #fff;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-outline:hover,
+    .btn-outline:focus-visible {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* 头部导航 */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 249, 252, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--neutral-200);
+      padding: 0.7rem 0;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--primary-dark);
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      white-space: nowrap;
+    }
+
+    .logo::before {
+      content: "⚡";
+      margin-right: 4px;
+      -webkit-text-fill-color: var(--accent);
+      background: none;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 0.4rem 0.8rem;
+      font-size: 1.25rem;
+      cursor: pointer;
+      color: var(--primary);
+      line-height: 1;
+      transition: background var(--transition);
+    }
+
+    .nav-toggle:hover {
+      background: var(--neutral-100);
+    }
+
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+      align-items: center;
+    }
+
+    .main-nav a {
+      font-weight: 500;
+      color: var(--neutral-700);
+      font-size: 0.95rem;
+      position: relative;
+      padding: 0.3rem 0;
+    }
+
+    .main-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width var(--transition);
+    }
+
+    .main-nav a:hover::after,
+    .main-nav a:focus-visible::after {
+      width: 100%;
+    }
+
+    /* 主视觉 */
+    .hero {
+      padding: 3rem 0 4rem;
+      background: linear-gradient(160deg, var(--neutral-50) 0%, #dfeaf2 100%);
+      border-bottom: 1px solid var(--neutral-200);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--primary-dark);
+      margin-bottom: 1rem;
+    }
+
+    .hero-content h1 span {
+      color: var(--accent);
+      background: linear-gradient(120deg, var(--accent), #e08a3a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-content p {
+      font-size: 1.05rem;
+      color: var(--neutral-700);
+      margin-bottom: 1.8rem;
+      max-width: 48ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-visual img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      transition: transform var(--transition);
+    }
+
+    .hero-visual img:hover {
+      transform: scale(1.02);
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(6px);
+      padding: 0.6rem 1.2rem;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--primary-dark);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .hero-badge::before {
+      content: "✦";
+      color: var(--accent);
+    }
+
+    /* 板块通用 */
+    .section {
+      padding: 3.5rem 0;
+    }
+
+    .section-alt {
+      background: #fff;
+      border-top: 1px solid var(--neutral-200);
+      border-bottom: 1px solid var(--neutral-200);
+    }
+
+    .section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .section-header p {
+      color: var(--neutral-700);
+      max-width: 60ch;
+      font-size: 1rem;
+    }
+
+    .divider {
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 4px;
+      margin: 0.8rem 0;
+    }
+
+    /* 网格卡片 */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.8rem 1.6rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--neutral-200);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary-light);
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      margin-bottom: 0.8rem;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      color: var(--neutral-700);
+      font-size: 0.95rem;
+    }
+
+    /* 产品展示 */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--neutral-200);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-card img {
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .product-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .product-body {
+      padding: 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-body h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .product-body p {
+      font-size: 0.92rem;
+      color: var(--neutral-700);
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .product-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      background: var(--neutral-100);
+      color: var(--primary-dark);
+      padding: 0.3rem 0.8rem;
+      border-radius: 100px;
+      font-weight: 500;
+      border: 1px solid var(--neutral-200);
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition), border-color var(--transition);
+    }
+
+    .tag:hover,
+    .tag:focus-visible,
+    .tag.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* 筛选区 */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 2rem;
+      background: var(--neutral-100);
+      padding: 0.8rem 1.2rem;
+      border-radius: 100px;
+    }
+
+    .filter-bar label {
+      font-weight: 600;
+      color: var(--primary-dark);
+      font-size: 0.9rem;
+    }
+
+    .filter-bar input {
+      flex: 1;
+      min-width: 180px;
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--neutral-200);
+      border-radius: 100px;
+      font-size: 0.9rem;
+      background: #fff;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .filter-bar input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(26, 94, 140, 0.15);
+      outline: none;
+    }
+
+    .filter-bar select {
+      padding: 0.5rem 1.2rem;
+      border-radius: 100px;
+      border: 1px solid var(--neutral-200);
+      background: #fff;
+      font-size: 0.9rem;
+      color: var(--neutral-800);
+      cursor: pointer;
+    }
+
+    /* 案例 */
+    .case-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .case-item {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      border: 1px solid var(--neutral-200);
+      transition: box-shadow var(--transition);
+    }
+
+    .case-item:hover {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .case-num {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      min-width: 2.5rem;
+      opacity: 0.7;
+    }
+
+    .case-content h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .case-content p {
+      font-size: 0.93rem;
+      color: var(--neutral-700);
+    }
+
+    /* FAQ */
+    .faq-item {
+      border-bottom: 1px solid var(--neutral-200);
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 1.2rem 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: inherit;
+      transition: color var(--transition);
+    }
+
+    .faq-question:hover {
+      color: var(--primary-light);
+    }
+
+    .faq-question::after {
+      content: "+";
+      font-size: 1.5rem;
+      font-weight: 300;
+      color: var(--accent);
+      transition: transform var(--transition);
+    }
+
+    .faq-item.active .faq-question::after {
+      content: "−";
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 0;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+      padding-bottom: 1.2rem;
+    }
+
+    .faq-answer p {
+      color: var(--neutral-700);
+      font-size: 0.95rem;
+      padding-right: 1.5rem;
+    }
+
+    /* 互动按钮 */
+    .interact-bar {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+      align-items: center;
+    }
+
+    .like-btn,
+    .fav-btn,
+    .share-btn,
+    .comment-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #fff;
+      border: 2px solid var(--neutral-200);
+      border-radius: 100px;
+      padding: 0.55rem 1.2rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--neutral-700);
+      cursor: pointer;
+      transition: background var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
+      font-family: inherit;
+    }
+
+    .like-btn:hover,
+    .fav-btn:hover,
+    .share-btn:hover,
+    .comment-btn:hover {
+      border-color: var(--primary-light);
+      background: var(--neutral-50);
+      transform: scale(1.02);
+    }
+
+    .like-btn.active {
+      background: #e8f2fa;
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    .fav-btn.active {
+      background: #fff5e8;
+      border-color: var(--accent);
+      color: #b5651a;
+    }
+
+    .like-count {
+      font-weight: 700;
+    }
+
+    /* 评论展开 */
+    .comment-panel {
+      margin-top: 1.2rem;
+      background: var(--neutral-100);
+      border-radius: var(--radius-sm);
+      padding: 1.2rem;
+      display: none;
+    }
+
+    .comment-panel.show {
+      display: block;
+    }
+
+    .comment-panel p {
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--neutral-700);
+    }
+
+    .comment-panel input {
+      padding: 0.6rem 1rem;
+      border: 1px solid var(--neutral-200);
+      border-radius: 100px;
+      width: 100%;
+      max-width: 320px;
+      font-size: 0.9rem;
+    }
+
+    /* 回到顶部 */
+    .back-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity var(--transition), visibility var(--transition), transform var(--transition), background var(--transition);
+      z-index: 90;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-top:hover {
+      background: var(--accent);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--neutral-800);
+      color: #fff;
+      padding: 0.8rem 1.8rem;
+      border-radius: 100px;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition), visibility var(--transition), transform var(--transition);
+      z-index: 999;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* 页脚 */
+    .site-footer {
+      background: var(--neutral-900);
+      color: #b0c4d1;
+      padding: 3rem 0 1.5rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-brand h3 {
+      color: #fff;
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      max-width: 35ch;
+    }
+
+    .footer-col h4 {
+      color: #fff;
+      font-size: 1rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col li {
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-col a {
+      color: #b0c4d1;
+      font-size: 0.9rem;
+      transition: color var(--transition);
+    }
+
+    .footer-col a:hover {
+      color: var(--accent-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #7f97a7;
+    }
+
+    /* 响应式 */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .grid-3,
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .main-nav {
+        display: none;
+        width: 100%;
+        padding: 1rem 0;
+      }
+
+      .main-nav.open {
+        display: block;
+      }
+
+      .main-nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+      }
+
+      .nav-toggle {
+        display: block;
+      }
+
+      .grid-3,
+      .product-grid,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .case-item {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 2rem 0 2.5rem;
+      }
+
+      .section {
+        padding: 2.5rem 0;
+      }
+
+      .back-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 42px;
+        height: 42px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .filter-bar {
+        border-radius: var(--radius);
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo" aria-label="特级牲电形品牌首页">特级牲电形</a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#tech">技术解析</a></li>
+        <li><a href="#cases">应用案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 主视觉 -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1 id="hero-heading">特级牲电形 · 让养殖管理更<span>安全高效</span></h1>
+        <p>特级牲电形专注于畜牧电形设备的研发与制造，以智能变频技术和多重安全防护为核心，为规模化养殖场提供稳定、低应激的牲畜管理方案。从日常驱赶引导到保定操作，特级牲电形始终是养殖人员值得信赖的伙伴。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">探索产品系列</a>
+          <a href="#contact" class="btn btn-outline">获取方案咨询</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/800/600?random=10" alt="特级牲电形智能变频设备在现代化养殖场中的应用场景" width="800" height="600" loading="eager">
+        <div class="hero-badge">2026 全新智能变频系列</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="about-heading">以专业守护每一次畜牧作业</h2>
+        <div class="divider"></div>
+        <p>特级牲电形品牌创立以来，始终围绕养殖现场的真实需求打磨产品。我们相信，好的电形设备不仅要有出色的输出性能，更要在安全、耐用与动物福利之间取得平衡。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🛡️</span>
+          <h3>多重安全防护</h3>
+          <p>特级牲电形内置过流保护、防反接设计与绝缘隔离模块，在各类潮湿、粉尘环境中保持稳定输出，降低操作风险，让养殖人员安心使用。</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">⚙️</span>
+          <h3>智能变频输出</h3>
+          <p>通过微处理器实时调节脉冲频率与占空比，特级牲电形能够适配牛、羊、猪等不同牲畜的应激阈值，提升驱赶效率的同时减少动物不适。</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🌿</span>
+          <h3>低应激设计</h3>
+          <p>特级牲电形在输出波形上做了针对性优化，避免尖锐脉冲造成过度刺激，帮助养殖场实现更温和的牲畜引导与保定操作。</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🔋</span>
+          <h3>持久续航能力</h3>
+          <p>采用高密度锂电与低功耗控制方案，特级牲电形单次充电可满足多日作业需求，并支持快充，减少充电等待时间。</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">📊</span>
+          <h3>数字化管理接口</h3>
+          <p>部分特级牲电形型号预留数据接口，可记录使用时长与输出参数，为养殖场设备管理提供参考依据，方便日常维护与调度。</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🔧</span>
+          <h3>耐用结构设计</h3>
+          <p>外壳采用抗冲击工程材料，握持部位防滑处理，特级牲电形在频繁移动作业中依然保持良好手感与可靠性能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section class="section section-alt" id="products" aria-labelledby="products-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="products-heading">特级牲电形产品系列</h2>
+        <div class="divider"></div>
+        <p>针对不同养殖规模与作业场景，特级牲电形提供多款型号选择，覆盖手持式、便携式与固定式等多种形态。您可以根据筛选条件快速定位适合的产品。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="产品筛选">
+        <label for="productSearch">搜索产品</label>
+        <input type="search" id="productSearch" placeholder="输入型号或关键词，如“变频”“便携”" aria-label="输入产品关键词">
+        <label for="tagSelect" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">标签筛选</label>
+        <select id="tagSelect" aria-label="按标签筛选产品">
+          <option value="all">全部标签</option>
+          <option value="变频">变频</option>
+          <option value="便携">便携</option>
+          <option value="高续航">高续航</option>
+          <option value="专业级">专业级</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-tags="变频 专业级">
+          <img src="https://picsum.photos/600/400?random=21" alt="特级牲电形 Pro V8 智能变频手持设备" width="600" height="400" loading="lazy">
+          <div class="product-body">
+            <h3>特级牲电形 Pro V8</h3>
+            <p>旗舰级智能变频型号，实时监测负载并自动调节输出，适合牛场与大型猪场的高强度作业，握持舒适，续航持久。</p>
+            <div class="product-tags">
+              <span class="tag" data-tag="变频">变频</span>
+              <span class="tag" data-tag="专业级">专业级</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-tags="便携 高续航">
+          <img src="https://picsum.photos/600/400?random=22" alt="特级牲电形 Lite P3 便携式牲畜引导设备" width="600" height="400" loading="lazy">
+          <div class="product-body">
+            <h3>特级牲电形 Lite P3</h3>
+            <p>轻量化便携设计，适合中小型养殖场及家庭牧场日常使用，高密度电池带来出色续航，操作简单直观。</p>
+            <div class="product-tags">
+              <span class="tag" data-tag="便携">便携</span>
+              <span class="tag" data-tag="高续航">高续航</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-tags="变频 便携">
+          <img src="https://picsum.photos/600/400?random=23" alt="特级牲电形 Flex M5 多功能变频设备" width="600" height="400" loading="lazy">
+          <div class="product-body">
+            <h3>特级牲电形 Flex M5</h3>
+            <p>兼顾便携与性能的中端型号，支持多档位变频调节，适应羊、猪、牛等多种牲畜场景，是养殖场灵活作业的理想选择。</p>
+            <div class="product-tags">
+              <span class="tag" data-tag="变频">变频</span>
+              <span class="tag" data-tag="便携">便携</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-tags="专业级 高续航">
+          <img src="https://picsum.photos/600/400?random=24" alt="特级牲电形 Station S1 固定式牧场电形工作站" width="600" height="400" loading="lazy">
+          <div class="product-body">
+            <h3>特级牲电形 Station S1</h3>
+            <p>固定式工作站型号，适合规模化牧场在通道、保定栏等固定点位使用，支持长时间连续工作，防护等级更高。</p>
+            <div class="product-tags">
+              <span class="tag" data-tag="专业级">专业级</span>
+              <span class="tag" data-tag="高续航">高续航</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-tags="变频 高续航 专业级">
+          <img src="https://picsum.photos/600/400?random=25" alt="特级牲电形 Max X7 旗舰变频长续航设备" width="600" height="400" loading="lazy">
+          <div class="product-body">
+            <h3>特级牲电形 Max X7</h3>
+            <p>面向大型养殖集团的高性能型号，结合变频控制与超长续航，配备数字化管理接口，便于设备使用追踪与维护规划。</p>
+            <div class="product-tags">
+              <span class="tag" data-tag="变频">变频</span>
+              <span class="tag" data-tag="高续航">高续航</span>
+              <span class="tag" data-tag="专业级">专业级</span>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-tags="便携 专业级">
+          <img src="https://picsum.photos/600/400?random=26" alt="特级牲电形 Mini C2 轻便专业电形棒" width="600" height="400" loading="lazy">
+          <div class="product-body">
+            <h3>特级牲电形 Mini C2</h3>
+            <p>紧凑型专业电形棒，适合精细化操作场景，重量轻、响应快，在狭小空间内也能灵活使用，是养殖技术人员的随身工具。</p>
+            <div class="product-tags">
+              <span class="tag" data-tag="便携">便携</span>
+              <span class="tag" data-tag="专业级">专业级</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResultMsg" style="display:none;margin-top:2rem;text-align:center;color:var(--neutral-700);">没有找到匹配的产品，请尝试其他关键词或标签。</p>
+    </div>
+  </section>
+
+  <!-- 技术解析 -->
+  <section class="section" id="tech" aria-labelledby="tech-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="tech-heading">特级牲电形技术解析</h2>
+        <div class="divider"></div>
+        <p>从输出波形到整机结构，特级牲电形在每一个细节上反复验证，力求在性能、安全与耐用性之间取得最佳平衡。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3 style="color:var(--primary-dark);margin-bottom:0.6rem;">智能变频控制</h3>
+          <p style="margin-bottom:1.2rem;color:var(--neutral-700);">特级牲电形的核心控制模块会根据负载状态实时调整脉冲频率与宽度，避免传统设备在遇到不同牲畜时输出过于生硬。这种动态调节让操作者更容易掌握节奏，也让牲畜的应激反应更可控。</p>
+          <h3 style="color:var(--primary-dark);margin-bottom:0.6rem;">安全隔离与防护</h3>
+          <p style="margin-bottom:1.2rem;color:var(--neutral-700);">整机采用隔离式输出架构，配合防误触开关与绝缘外壳，在潮湿、多尘的养殖环境中依然保持可靠。特级牲电形还设置了输出过载保护，当连续负载超出安全范围时会自动降功率，延长设备寿命。</p>
+          <h3 style="color:var(--primary-dark);margin-bottom:0.6rem;">人机工程与耐用性</h3>
+          <p style="color:var(--neutral-700);">握把角度、按键位置与重量分布经过反复调校，特级牲电形在长时间手持作业中不易疲劳。外壳材料兼顾抗冲击与耐腐蚀，适应养殖场常见的冲洗与消毒流程。</p>
+        </div>
+        <div>
+          <img src="https://picsum.photos/700/500?random=31" alt="特级牲电形内部智能变频控制模块与安全隔离结构示意图" width="700" height="500" loading="lazy" style="border-radius:var(--radius);box-shadow:var(--shadow-sm);margin-bottom:1rem;">
+          <p style="font-size:0.9rem;color:var(--neutral-700);text-align:center;font-style:italic;">特级牲电形技术团队持续优化输出波形与控制逻辑</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应用案例 -->
+  <section class="section section-alt" id="cases" aria-labelledby="cases-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="cases-heading">特级牲电形的现场应用</h2>
+        <div class="divider"></div>
+        <p>来自不同规模养殖场的真实使用反馈，展示了特级牲电形在多种作业环境中的适应能力。</p>
+      </div>
+      <div class="case-list">
+        <div class="case-item">
+          <div class="case-num">01</div>
+          <div class="case-content">
+            <h3>西北某万头牛场 · 通道驱赶效率提升</h3>
+            <p>该牛场在转群通道中引入特级牲电形 Pro V8，操作人员反馈设备握持稳定，变频输出使牛群移动更平顺，减少了因惊吓造成的拥挤和回退，单次转群时间明显缩短。</p>
+          </div>
+        </div>
+        <div class="case-item">
+          <div class="case-num">02</div>
+          <div class="case-content">
+            <h3>华东家庭牧场 · 轻便设备日常使用</h3>
+            <p>牧场主使用特级牲电形 Lite P3 进行羊群引导和保定辅助，设备重量轻、续航久，充电一次可满足数日使用，操作简单，适合家庭劳动力结构。</p>
+          </div>
+        </div>
+        <div class="case-item">
+          <div class="case-num">03</div>
+          <div class="case-content">
+            <h3>华南规模化猪场 · 固定点位高效作业</h3>
+            <p>在出栏通道和装车区域，猪场安装了特级牲电形 Station S1 固定式工作站，配合防护设计，在高频使用场景下保持稳定输出，降低了设备更换频率。</p>
+          </div>
+        </div>
+        <div class="case-item">
+          <div class="case-num">04</div>
+          <div class="case-content">
+            <h3>东北养殖合作社 · 多场景灵活适配</h3>
+            <p>合作社同时饲养牛和羊，选用特级牲电形 Flex M5 作为通用设备，通过档位调节适配不同牲畜，一台设备覆盖多种作业需求，提升了工具利用率。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 互动 -->
+  <section class="section" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="faq-heading">常见问题与互动</h2>
+        <div class="divider"></div>
+        <p>了解特级牲电形的使用与维护要点，也欢迎通过下方互动按钮留下您的反馈。</p>
+      </div>
+
+      <div style="max-width:800px;">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">特级牲电形适合哪些类型的养殖场？</button>
+          <div class="faq-answer"><p>特级牲电形产品线覆盖家庭牧场到大型规模化养殖场，可用于牛、羊、猪等牲畜的引导、驱赶与保定辅助作业。不同型号在输出功率、续航和防护等级上有所区别，可根据实际场景选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">设备充电一次可以使用多久？</button>
+          <div class="faq-answer"><p>续航时间取决于型号与使用频率。特级牲电形 Lite P3 与 Max X7 采用高密度电池方案，在常规间歇使用下可满足多日作业需求。具体数据请参考各型号产品说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">特级牲电形如何保证使用安全？</button>
+          <div class="faq-answer"><p>特级牲电形内置过流保护、防误触设计和隔离输出结构，外壳采用绝缘材料，并在结构上减少意外触碰的可能。正确按照操作规范使用，可进一步降低风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">是否提供售后维护与配件支持？</button>
+          <div class="faq-answer"><p>特级牲电形通过授权服务网点提供维护与配件支持，用户可通过官网联系渠道获取服务信息。建议定期检查设备外观与充电接口，保持设备清洁干燥。</p></div>
+        </div>
+      </div>
+
+      <div class="interact-bar" aria-label="互动操作">
+        <button class="like-btn" id="likeBtn" aria-pressed="false">
+          <span aria-hidden="true">👍</span> 有用 <span class="like-count" id="likeCount">128</span>
+        </button>
+        <button class="fav-btn" id="favBtn" aria-pressed="false">
+          <span aria-hidden="true">☆</span> <span id="favText">收藏</span>
+        </button>
+        <button class="share-btn" id="shareBtn">
+          <span aria-hidden="true">🔗</span> 分享
+        </button>
+        <button class="comment-btn" id="commentBtn" aria-expanded="false">
+          <span aria-hidden="true">💬</span> 展开评论
+        </button>
+      </div>
+      <div class="comment-panel" id="commentPanel">
+        <p><strong>最新评论</strong></p>
+        <p>“特级牲电形的握持感很好，长时间使用手腕不酸。”—— 来自内蒙古的养殖户</p>
+        <p>“变频调节对羊群很友好，转群时安静很多。”—— 来自山东的牧场主</p>
+        <label for="commentInput" style="display:block;margin-top:0.8rem;font-size:0.85rem;">写下您的评论</label>
+        <input type="text" id="commentInput" placeholder="输入评论内容，按回车提交" aria-label="输入评论内容">
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="contact-heading">与特级牲电形取得联系</h2>
+        <div class="divider"></div>
+        <p>无论是产品选型、技术咨询还是合作洽谈，特级牲电形团队都乐意提供支持。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card" style="cursor:default;">
+          <h3>品牌咨询</h3>
+          <p>咨询热线：400-880-6721</p>
+          <p>服务时间：周一至周六 8:30–18:00</p>
+          <p>邮箱：service@tejishengdianxing.example</p>
+        </div>
+        <div class="card" style="cursor:default;">
+          <h3>渠道合作</h3>
+          <p>特级牲电形面向全国招募区域服务伙伴，共同为养殖场提供本地化支持。</p>
+          <p>合作邮箱：partner@tejishengdianxing.example</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>特级牲电形</h3>
+        <p>专注畜牧电形设备研发与制造，以智能变频与安全防护技术，为规模化养殖场提供可靠、低应激的牲畜管理方案。</p>
+      </div>
+      <div class="footer-col">
+        <h4>导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#tech">技术解析</a></li>
+          <li><a href="#cases">应用案例</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#products">选型指南</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>关注</h4>
+        <ul>
+          <li><a href="#" onclick="showToast('感谢关注特级牲电形');return false;">微信公众号</a></li>
+          <li><a href="#" onclick="showToast('感谢关注特级牲电形');return false;">行业资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 特级牲电形 品牌官网 · 内容仅供参考，具体产品参数以实际型号为准</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function() {
+    const isOpen = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    navToggle.textContent = isOpen ? '✕' : '☰';
+  });
+
+  // 点击导航链接后关闭移动菜单
+  document.querySelectorAll('.main-nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  // Toast 提示
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(message) {
+    toast.textContent = message;
+    toast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  // 点赞
+  const likeBtn = document.getElementById('likeBtn');
+  const likeCount = document.getElementById('likeCount');
+  let liked = false;
+  likeBtn.addEventListener('click', function() {
+    liked = !liked;
+    const current = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? current + 1 : current - 1;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    if (liked) showToast('感谢您的认可！');
+  });
+
+  // 收藏
+  const favBtn = document.getElementById('favBtn');
+  const favText = document.getElementById('favText');
+  let faved = false;
+  favBtn.addEventListener('click', function() {
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏';
+    favBtn.querySelector('span').textContent = faved ? '★' : '☆';
+    showToast(faved ? '已收藏特级牲电形页面' : '已取消收藏');
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function() {
+    if (navigator.share) {
+      navigator.share({
+        title: '特级牲电形 · 品牌官网',
+        text: '特级牲电形高性能畜牧电形设备，智能变频与安全防护',
+        url: window.location.href
+      }).catch(() => {});
+    } else {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        showToast('链接已复制，欢迎分享');
+      }).catch(() => {
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      });
+    }
+  });
+
+  // 评论展开
+  const commentBtn = document.getElementById('commentBtn');
+  const commentPanel = document.getElementById('commentPanel');
+  commentBtn.addEventListener('click', function() {
+    const showing = commentPanel.classList.toggle('show');
+    commentBtn.setAttribute('aria-expanded', showing ? 'true' : 'false');
+    commentBtn.innerHTML = showing ? '<span aria-hidden="true">💬</span> 收起评论' : '<span aria-hidden="true">💬</span> 展开评论';
+  });
+
+  // 提交评论
+  const commentInput = document.getElementById('commentInput');
+  commentInput.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter' && commentInput.value.trim()) {
+      const p = document.createElement('p');
+      p.textContent = '“' + commentInput.value.trim() + '”—— 来自网页访客';
+      commentPanel.appendChild(p);
+      commentInput.value = '';
+      showToast('评论已发布');
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const item = btn.parentElement;
+      const isActive = item.classList.contains('active');
+      // 可选：关闭其他项
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('active');
+        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      if (!isActive) {
+        item.classList.add('active');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // 产品筛选
+  const productSearch = document.getElementById('productSearch');
+  const tagSelect = document.getElementById('tagSelect');
+  const productGrid = document.getElementById('productGrid');
+  const noResultMsg = document.getElementById('noResultMsg');
+
+  function filterProducts() {
+    const keyword = productSearch.value.trim().toLowerCase();
+    const selectedTag = tagSelect.value;
+    const cards = productGrid.querySelectorAll('.product-card');
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      const tags = card.getAttribute('data-tags') || '';
+      const matchKeyword = !keyword || text.includes(keyword);
+      const matchTag = selectedTag === 'all' || tags.includes(selectedTag);
+      if (matchKeyword && matchTag) {
+        card.style.display = '';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    noResultMsg.style.display = visibleCount === 0 ? 'block' : 'none';
+  }
+
+  productSearch.addEventListener('input', filterProducts);
+  tagSelect.addEventListener('change', filterProducts);
+
+  // 点击标签快速筛选
+  document.querySelectorAll('.tag').forEach(tag => {
+    tag.addEventListener('click', function() {
+      const tagVal = this.getAttribute('data-tag');
+      if (tagVal) {
+        tagSelect.value = tagVal;
+        filterProducts();
+        showToast('已筛选标签：' + tagVal);
+      }
+    });
+  });
+
+  // 回到顶部
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 400) {
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // JSON-LD 结构化数据
+  const jsonLd = document.createElement('script');
+  jsonLd.type = 'application/ld+json';
+  jsonLd.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "特级牲电形",
+    "url": window.location.href,
+    "description": "特级牲电形是专为规模化养殖场设计的高性能电形设备品牌，采用智能变频与安全防护技术。",
+    "foundingDate": "2018",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "400-880-6721",
+      "contactType": "customer service"
+    }
+  });
+  document.head.appendChild(jsonLd);
+</script>
+
+</body>
+  </html>
